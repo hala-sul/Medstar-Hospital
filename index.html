@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medstar Hospital</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <div id="loader">
+    <h1 class="loader-text">MEDSTAR HOSPITAL</h1>
+  </div>
+<header id="home">
+  <div class="navbar">
+    
+    <nav class="container">
+      <img src="./favicon.png" class="logo" alt="Medstar">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <!-- <li><a href="#services">Services</a></li> -->
+        <li><a href="#ai-assistant">Ai-assistant</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#rooms">Room</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#donation">Donation</a></li>
+      </ul>
+      <button id="darkToggle" class="btn btn-secondary">🌙</button>
+    </nav>
+  </div>
+
+  <div class="home-content">
+    <div class="container">
+      <small>WE GIVE YOU THE BEST!</small>
+      <h1>We Provide <span class="text-primary">Medical</span> Services You Can <span class="text-primary">Trust</span></h1>
+      <p>
+        Our professional medical team is ready to provide advanced healthcare solutions
+        with compassion and excellence.
+      </p>
+      <a href="#contact" class="btn btn-primary">Get Appointment</a>
+      <a href="#contact" class="btn btn-secondary">Contact Now</a>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="section" class="fade-in">
+<div class="container">
+  <div class="title">
+    <h2>We Offer Different Services To Improve Your Health</h2>
+    <p>
+      At Medstar Hospital, we combine modern technology with compassionate care.
+    </p>
+  </div>
+
+  <div class="about-grid">
+    <div>
+      <h3>Who We Are</h3>
+      <p>
+        Healthcare is more than treatment — it’s about dignity, respect,
+        and excellence in every interaction.
+      </p>
+      <p>
+        Our mission is to deliver high-quality medical services
+        while ensuring comfort and safety for every patient.
+      </p>
+    </div>
+    <img src="./about-img.jpeg" alt="">
+  </div>
+</div>
+</section>
+
+<section id="info" >
+<div class="container info-grid">
+  <div class="card">
+    <i class="fa-solid fa-hospital"></i>
+    <span>3468</span>
+    <p>Hospital Rooms</p>
+  </div>
+
+  <div class="card">
+    <i class="fa-solid fa-user-doctor"></i>
+    <span>557</span>
+    <p>Specialist Doctors</p>
+  </div>
+
+  <div class="card">
+    <i class="fa-solid fa-smile"></i>
+    <span>4379</span>
+    <p>Happy Patients</p>
+  </div>
+
+  <div class="card">
+    <i class="fa-solid fa-award"></i>
+    <span>32</span>
+    <p>Years Experience</p>
+  </div>
+</div>
+</section>
+
+<!-- <section id="services" class="section" class="fade-in">
+<div class="container">
+  <div class="title">
+    <h2>Our Medical Services</h2>
+  </div>
+
+  <div class="services-grid">
+    <div class="service">
+      <i class="fa-solid fa-heart-pulse"></i>
+      <h3>Heart Surgery</h3>
+      <p>Advanced heart care with the latest surgical techniques.</p>
+    </div>
+
+    <div class="service">
+      <i class="fa-solid fa-tooth"></i>
+      <h3>Dental Care</h3>
+      <p>Professional dental services for a healthier smile.</p>
+    </div>
+
+    <div class="service">
+      <i class="fa-solid fa-eye"></i>
+      <h3>Vision Care</h3>
+      <p>Comprehensive eye exams and treatment solutions.</p>
+    </div>
+  </div>
+</div>
+</section> -->
+<!-- <section id="doctors" class="section fade-in">
+  <div class="container">
+    <div class="title">
+      <h2>Our Specialist Doctors</h2>
+    </div>
+
+    <div class="doctors-grid">
+
+      <div class="doctor-card">
+        <img src="./images/doctor1.jpg" alt="">
+        <h3>Dr. John Smith</h3>
+        <p>Cardiologist</p>
+      </div>
+
+      <div class="doctor-card">
+        <img src="./images/doctor2.jpg" alt="">
+        <h3>Dr. Sarah Lee</h3>
+        <p>Dentist</p>
+      </div>
+
+      <div class="doctor-card">
+        <img src="./images/doctor3.jpg" alt="">
+        <h3>Dr. Michael Brown</h3>
+        <p>Ophthalmologist</p>
+      </div>
+
+    </div>
+  </div>
+</section> -->
+<section id="ai-assistant" class="section bg-light fade-in">
+  <div class="container">
+    <div class="title">
+      <h2>Medical AI Assistant</h2>
+      <p>Describe your symptoms and we will guide you.</p>
+    </div>
+
+    <div class="chat-container">
+      <div class="chat-box" id="chatBox">
+        <div class="message bot">
+          Hello 👋 How can I help you today?
+        </div>
+      </div>
+
+      <div class="chat-input">
+        <input type="text" id="userInput" placeholder="Type your symptoms...">
+        <button id="sendBtn">Send</button>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="doctors" class="section fade-in">
+  <div class="container">
+    <div class="title">
+      <h2>Our Specialist Doctors</h2>
+    </div>
+
+    <div class="slider-container">
+      <button class="slider-btn prev">❮</button>
+
+      <div class="doctors-slider">
+
+        <div class="doctor-card"
+          data-name="Dr. John Smith"
+          data-special="Cardiologist"
+          data-operations="1200+ Successful Surgeries"
+          data-degree="Harvard Medical School">
+          <img src="./doctor-1.jpg">
+          <h3>Dr. John Smith</h3>
+          <p>Cardiologist</p>
+          <div class="rating">
+            <i class="fa-solid fa-star" data-rate="1"></i>
+            <i class="fa-solid fa-star" data-rate="2"></i>
+            <i class="fa-solid fa-star" data-rate="3"></i>
+            <i class="fa-solid fa-star" data-rate="4"></i>
+            <i class="fa-solid fa-star" data-rate="5"></i>
+          </div>
+        </div>
+
+        <div class="doctor-card"
+          data-name="Dr. Sarah Lee"
+          data-special="Dentist"
+          data-operations="900+ Dental Procedures"
+          data-degree="University of Toronto">
+          <img src="./doctor-4.jpg">
+          <h3>Dr. Sarah Lee</h3>
+          <p>Dentist</p>
+          <div class="rating">
+            <i class="fa-solid fa-star" data-rate="1"></i>
+            <i class="fa-solid fa-star" data-rate="2"></i>
+            <i class="fa-solid fa-star" data-rate="3"></i>
+            <i class="fa-solid fa-star" data-rate="4"></i>
+            <i class="fa-solid fa-star" data-rate="5"></i>
+          </div>
+        </div>
+
+        <div class="doctor-card"
+          data-name="Dr. Michael Brown"
+          data-special="Ophthalmologist"
+          data-operations="1500+ Eye Surgeries"
+          data-degree="Oxford University">
+          <img src="./contact.jpg">
+          <h3>Dr. Michael Brown</h3>
+          <p>Ophthalmologist</p>
+          <div class="rating">
+            <i class="fa-solid fa-star" data-rate="1"></i>
+            <i class="fa-solid fa-star" data-rate="2"></i>
+            <i class="fa-solid fa-star" data-rate="3"></i>
+            <i class="fa-solid fa-star" data-rate="4"></i>
+            <i class="fa-solid fa-star" data-rate="5"></i>
+          </div>
+        </div>
+        <div class="doctor-card"
+          data-name="Dr. Mohamad Said"
+          data-special="Pediatrician"
+          data-operations="+700 child"
+          data-degree="Oxford University">
+          <img src="./doctor-5.jpg">
+          <h3>Dr. Mohamad Said</h3>
+          <p>Pediatrician</p>
+          <div class="rating">
+            <i class="fa-solid fa-star" data-rate="1"></i>
+            <i class="fa-solid fa-star" data-rate="2"></i>
+            <i class="fa-solid fa-star" data-rate="3"></i>
+            <i class="fa-solid fa-star" data-rate="4"></i>
+            <i class="fa-solid fa-star" data-rate="5"></i>
+          </div>
+        </div>
+        <div class="doctor-card"
+          data-name="Dr. Yaser Daher"
+          data-special="Dermatologist"
+          data-operations="1500+ Surgeries"
+          data-degree="Oxford University">
+          <img src="./doctor-6.jpg">
+          <h3>Dr. Yaser Daher</h3>
+          <p>Dermatologist</p>
+          <div class="rating">
+            <i class="fa-solid fa-star" data-rate="1"></i>
+            <i class="fa-solid fa-star" data-rate="2"></i>
+            <i class="fa-solid fa-star" data-rate="3"></i>
+            <i class="fa-solid fa-star" data-rate="4"></i>
+            <i class="fa-solid fa-star" data-rate="5"></i>
+          </div>
+        </div>
+        <div class="doctor-card"
+          data-name="Dr. Mark Sami"
+          data-special="Orthopedic doctor"
+          data-operations="1500+ Eye Surgeries"
+          data-degree="Oxford University">
+          <img src="./doctor-2.jpg">
+          <h3>Dr. Mark Sami</h3>
+          <p>Orthopedic doctor</p>
+          <div class="rating">
+            <i class="fa-solid fa-star" data-rate="1"></i>
+            <i class="fa-solid fa-star" data-rate="2"></i>
+            <i class="fa-solid fa-star" data-rate="3"></i>
+            <i class="fa-solid fa-star" data-rate="4"></i>
+            <i class="fa-solid fa-star" data-rate="5"></i>
+          </div>
+        </div>
+        <div class="doctor-card"
+          data-name="Dr. Sami Ahmad"
+          data-special="gastroenterologist"
+          data-operations="1500+ Surgeries"
+          data-degree="Oxford University">
+          <img src="./doctor-7.jpg">
+          <h3>Dr. Sami Ahmad</h3>
+          <p>gastroenterologist</p>
+          <div class="rating">
+            <i class="fa-solid fa-star" data-rate="1"></i>
+            <i class="fa-solid fa-star" data-rate="2"></i>
+            <i class="fa-solid fa-star" data-rate="3"></i>
+            <i class="fa-solid fa-star" data-rate="4"></i>
+            <i class="fa-solid fa-star" data-rate="5"></i>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="slider-btn next">❯</button>
+    </div>
+  </div>
+  
+</section>
+
+<div class="doctor-popup">
+  <div class="popup-content">
+    <span class="close-popup">&times;</span>
+    <h3 id="popupName"></h3>
+    <p id="popupSpecial"></p>
+    <p id="popupOperations"></p>
+    <p id="popupDegree"></p>
+
+    <button id="bookDoctor" class="btn btn-primary">
+      Book With This Doctor
+    </button>
+  </div>
+</div>
+<section id="rooms" class="section">
+  <div class="container">
+    <div class="title">
+      <h2>Hospital Rooms</h2>
+    </div>
+
+    <div class="rooms-grid">
+
+      <div class="room-card" data-room="VIP Room" data-price="300" data-stars="5">
+        <img src="./room-1.jpg">
+        <h3>VIP Room</h3>
+        <p class="price">$300 / night</p>
+        <div class="stars" data-rating="5"></div>
+        <button class="btn book-room">Book Room</button>
+      </div>
+
+      <div class="room-card" class="room-2" data-room="Private Room" data-price="200" data-stars="4">
+        <img src="./room-222.jpg">
+        <h3>Private Room</h3>
+        <p class="price">$200 / night</p>
+        <div class="stars" data-rating="4"></div>
+        <button class="btn book-room">Book Room</button>
+      </div>
+
+      <div class="room-card" data-room="Standard Room" data-price="120" data-stars="3">
+        <img src="./room-33.jpg">
+        <h3>Standard Room</h3>
+        <p class="price">$120 / night</p>
+        <div class="stars" data-rating="3"></div>
+        <button class="btn book-room">Book Room</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section id="contact" class="section bg-light">
+<div class="container">
+  <div class="title">
+    <h2>Book An Appointment</h2>
+  </div>
+
+  <form class="contact-form" id="appointmentForm">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Email Address" required>
+    <input type="number" placeholder="Phone Number" required>
+    <!-- <select required>
+      <option value="">Select Doctor</option>
+      <option>Dr. John Smith - Cardiologist</option>
+      <option>Dr. Sarah Lee - Dentist</option>
+      <option>Dr. Michael Brown - Ophthalmologist</option>
+      <option>Dr. Michael Brown - Ophthalmologist</option>
+      <option>Dr. Michael Brown - Ophthalmologist</option>
+      <option>Dr. Michael Brown - Ophthalmologist</option>
+      <option>Dr. Michael Brown - Ophthalmologist</option>
+    </select> -->
+    <select id="doctorSelect" required>
+      <option value="">Select Doctor</option>
+      <option value="Dr. John Smith">Dr. John Smith - Cardiologist</option>
+      <option value="Dr. Sarah Lee">Dr. Sarah Lee - Dentist</option>
+      <option value="Dr. Michael Brown">Dr. Michael Brown - Ophthalmologist</option>
+      <option value="Dr. Mohamad Said">Dr. Mohamad Said - Pediatrician </option>
+      <option value="Dr. Yaser Daher">Dr. Yaser Daher - Dermatologist</option>
+      <option value="Dr. Mark Sami">Dr. Mark Sami - Orthopedic doctor</option>
+      <option value="Dr. Sami Ahmad">Dr. Sami Ahmad - gastroenterologist</option>
+    </select>
+    <select id="roomSelect" required>
+      <option value="">Select Room</option>
+      <option value="VIP Room">VIP Room</option>
+      <option value="Private Room">Private Room</option>
+      <option value="Standard Room">Standard Room</option>
+    </select>
+    <textarea placeholder="Write your message here..." required></textarea>
+    
+    <button type="submit" class="btn btn-primary">Submit</button>
+  </form>
+</div>
+</section>
+<section id="donation" class="section">
+  <div class="container">
+    <div class="donation-box">
+
+      <h2>Support Our Patients ❤️</h2>
+      <p>Your donation helps patients get better care.</p>
+
+      <div class="amount-options">
+        <button type="button" class="amount-btn">$10</button>
+        <button type="button" class="amount-btn">$25</button>
+        <button type="button" class="amount-btn">$50</button>
+        <button type="button" class="amount-btn">$100</button>
+      </div>
+
+      <input type="number" id="customAmount" placeholder="Enter custom amount">
+
+      <button type="button" id="donateBtn" class="btn btn-primary donate-btn">
+        Donate Now
+      </button>
+
+      <!-- Progress Bar -->
+      <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+
+      <p id="totalAmount">Total Donations: $0</p>
+
+      <!-- Thank You Message -->
+      <p id="thankMessage" class="thank-message"></p>
+
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container footer-grid">
+
+    <div class="footer-col">
+      <h3>Medstar Hospital</h3>
+      <p>
+        We provide trusted healthcare services with modern technology
+        and experienced doctors to ensure your safety and comfort.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Our Location</h4>
+      <p><i class="fa-solid fa-location-dot"></i> 123 Health Street</p>
+      <p><i class="fa-solid fa-city"></i> Toronto, Canada</p>
+      <p><i class="fa-solid fa-phone"></i> +1 234 567 890</p>
+      <p><i class="fa-solid fa-envelope"></i> info@medstar.com</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Follow Us</h4>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Medstar Hospital | All Rights Reserved</p>
+  </div>
+</footer>
+<script src="./script.js"></script>
+</body>
+</html>
