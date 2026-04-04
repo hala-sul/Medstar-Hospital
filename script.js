@@ -13,6 +13,12 @@ window.addEventListener("load", ()=>{
           }
         });
       });
+      const toggle = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector("nav ul");
+
+toggle.addEventListener("click", () => {
+  navLinks.classList.toggle("active");
+});
       // const from = document.querySelector(".contact-form");
   
   // form.addEventListener("submit", function(e){
